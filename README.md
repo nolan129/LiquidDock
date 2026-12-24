@@ -20,6 +20,7 @@ LiquidDock looks at this page's releases every hour. When there is a newer one i
 
 - **Claude** is read with Claude Code's sign-in on this PC, which is never changed. Without it, sign in to claude.ai from the usage panel; that needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) and WebView2.
 - **Codex** needs the Codex CLI, signed in with `codex login`.
+- **Several accounts** of one service are shown side by side, each with its own ring and its own part in the panel. LiquidDock finds sign-ins in `.claude*` and `.codex*` folders in your user folder, and the Claude folder OpenCode's settings name (`configDir`). Hide one, or add another folder, in **Settings**, **Usage**, **Accounts**. A second account's sign-in is only read, never renewed: when it runs out, the last numbers stay until you use that account again.
 
 Settings and tokens stay on your PC, in `data` next to the program.
 
